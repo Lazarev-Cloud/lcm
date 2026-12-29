@@ -47,7 +47,7 @@ jobs:
             TORCH_INDEX_URL=https://download.pytorch.org/whl/cpu
       - name: Trivy scan image (local docker)
         id: trivy
-        uses: aquasecurity/trivy-action@0.32.0
+        uses: aquasecurity/trivy-action@57a97c7e7821a5776cebc9bb87c984fa69cba8f1 # v0.35.0
         with:
           image-ref: lcm:ci-scan
           severity: HIGH,CRITICAL
